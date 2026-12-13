@@ -16,7 +16,7 @@ public class FactorialTest {
 
     @Test
     void pruebaFactorialDeTres() {
-        assertEquals(5, Factorial.calcular(3));
+        assertEquals(6, Factorial.calcular(3));
     }
 
     @Test
